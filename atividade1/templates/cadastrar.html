@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename = 'cadastro.css')}}">
+    <title>Fazer Cadastro</title>
+</head>
+<body>
+    <form action="/cadastrar" method="POST">
+        <h1>Cadastro de Preferências</h1>
+
+        <label for="nome">Nome de usuário:</label>
+        <input type="text" id="nome" name="nome" required/>
+
+        <label for="genero">Gênero favorito:</label>
+        <select name="genero" id="genero" required>
+            <option value="acao">Ação</option>
+            <option value="comedia">Comédia</option>
+            <option value="drama">Drama</option>
+            <option value="ficcao">Ficção</option>
+            <option value="terror">Terror</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="notificar" name="notificar"/>
+            Você aceita receber notificações por e-mail?
+        </label>
+      
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

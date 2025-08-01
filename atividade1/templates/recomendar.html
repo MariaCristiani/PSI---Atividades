@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename = 'recomendar.css')}}">
+    <title>Recomendações</title>
+</head>
+<body>
+    <h1>Recomendações de Filmes</h1>
+
+    {% if filmes %}
+        <h2>Filmes do gênero: {{ genero | capitalize }}</h2>
+        <ul>
+            {% for filme in filmes %}
+                <li>{{ filme }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Nenhum filme encontrado para o gênero "{{ genero }}".</p>
+        <p>Gêneros disponíveis: ação, comédia, drama, ficção, terror.</p>
+    {% endif %}
+</body>
+</html>
+

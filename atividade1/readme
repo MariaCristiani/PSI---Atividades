@@ -1,0 +1,25 @@
+ 1. Framework Flask
+    - Utilizado para criar o servidor web, gerenciar rotas e tratar requisições HTTP.
+    - A estrutura do projeto segue o padrão típico do Flask:
+    - `app.py`: Ponto de entrada da aplicação.
+    - `templates/`: Contém os templates HTML renderizados pelo `render_template()`.
+    - `static/`: Contém os arquivos CSS, JS e imagens.
+
+2. Templates HTML
+    - Localizados na pasta `templates`.
+    - Renderizados dinamicamente utilizando o mecanismo de templates Jinja2.
+    - Inclui templates comuns como `index.html` e `base.html` para estruturação e reutilização.
+
+3. CSS e JavaScript
+    - Os assets estáticos estão na pasta `static`.
+    - CSS para estilização e JavaScript para interações dinâmicas.
+
+4. Variáveis de Ambiente
+    - Configuradas utilizando `FLASK_APP` e `FLASK_ENV` para definir o ponto de entrada e o modo de ambiente da aplicação.
+
+5. Ambiente Virtual
+    - Ambiente Python isolado criado com `venv` para gerenciar dependências sem interferir na instalação global.
+
+6. Gerenciamento de Dependências
+    - As dependências estão listadas no arquivo `requirements.txt`.
+    - Use o comando `pip freeze > requirements.txt` para atualizar as dependências.

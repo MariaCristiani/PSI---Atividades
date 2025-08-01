@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='ver.css') }}">
+    <title>Preferências</title>
+</head>
+<body>
+    <h1>Ver preferências do Usuário</h1>
+    <div class="content">
+        {% if nome and genero and notificar %}
+        <p><strong>Nome do usuário:</strong> {{ nome }}</p>
+        <p><strong>Gênero favorito:</strong> {{ genero }}</p>
+        <p><strong>Receber notificações por e-mail:</strong> {{ 'Sim' if notificar == 'True' else 'Não' }}</p>
+        {% else %}
+            <p>{{ mensagem }}</p>
+            <a href="{{ cadastrar_url }}">Clique aqui para cadastrar suas preferências</a>
+        {% endif %}
+    </div>
+</body>
+</html>
