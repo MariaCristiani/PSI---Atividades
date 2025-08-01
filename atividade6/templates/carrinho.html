@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename = 'carrinho.css')}}">
+    <title>Carrinho</title>
+</head>
+<body>
+
+    <h1>Seu Carrinho</h1>
+
+    {% if carrinho %}
+    <ul>
+        {% for item in carrinho %}
+        <li>{{ item.nome }} - R$ {{ "%.2f"|format(item.preco) }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="{{ url_for('limpar_carrinho') }}">Esvaziar Carrinho</a> |
+    <a href="{{ url_for('finalizar_compra') }}">Finalizar Compra</a> |
+    <a href="{{ url_for('listar_produtos') }}">Voltar para Produtos</a> |
+    <a href="{{ url_for('base') }}">Retornar à Página Inicial</a>
+
+    {% else %}
+    <p>Seu carrinho está vazio.</p>
+    <a href="{{ url_for('listar_produtos') }}">Voltar para Produtos</a> |
+    <a href="{{ url_for('base') }}">Retornar à Página Inicial</a>
+    {% endif %}
+
+</body>
+</html>

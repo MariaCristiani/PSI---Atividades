@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1, 
+        "nome": "Espelho de Cristal Redondo", 
+        "preco": 395.99
+    },
+    {
+        "id": 2, 
+        "nome": "Espelho de Cristal Orgânico",
+        "preco": 269.99
+    },
+    {
+        "id": 3, 
+        "nome": "Espelho de Cristal Meia Lua", 
+        "preco": 404.99
+    },
+    {
+        "id": 4, 
+        "nome": "Espelho Corpo Inteiro Retangular", 
+        "preco": 78.00
+    }
+]

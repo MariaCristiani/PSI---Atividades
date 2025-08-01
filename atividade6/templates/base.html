@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página base</title>
+    <link rel="stylesheet" href="{{url_for('static', filename = 'base.css')}}">
+</head>
+<body>
+        <h1>Bem-vindo, {{ nome }}!</h1>
+    <a href="{{ url_for('listar_produtos') }}">Ver Produtos</a> 
+    <a href="{{ url_for('ver_carrinho') }}">Ver Carrinho</a> 
+    <a href="{{ url_for('logout') }}">Voltar</a>
+
+</body>
+</html>
